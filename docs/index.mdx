@@ -1,0 +1,45 @@
+# 3D GPT Technical Documentation & Asset Pipeline
+
+> **Maintainer Notice:** Maintained by the [3D GPT](https://3dgpt.net/) team. This open documentation covers practical reference capture, multi-engine AI 3D generation, and clean export workflows for **GLB, OBJ, and binary STL** assets.
+
+**[3D GPT](https://3dgpt.net/)** is an online AI image-to-3D and text-to-3D model generator designed for indie game developers, 3D printing makers (FDM & SLA resin), WebGL/AR engineers, and e-commerce teams.
+
+## Supported 3D Generation Engines
+
+Compare leading 3D engines in a single workspace before exporting:
+
+- **Fast Blockout & Framing Validation:** `TRELLIS 2 (512 Fast)`, `Hunyuan 3.1 Rapid`
+- **Hero Geometry & PBR Production:** `Tripo 3D 3.5`, `Tripo P1`, `Hunyuan3D V3`, `Meshy 3D 7.5`, `Rodin 2.5`, `Seed3D 3.0`
+
+## Pre-Export 60-Second Browser Triage
+
+Before downloading any generated mesh from [3D GPT](https://3dgpt.net/), inspect three modes inside the 360° WebGL viewer:
+
+1. **White-Clay Mode:** Strip PBR textures to verify true physical relief and back-side thickness.
+2. **Wireframe Overlay:** Catch detached floating shards, open underside holes, and overly thin walls.
+3. **PBR Shaded View:** Check diffuse albedo purity and dielectric roughness contrast.
+
+## Export Format Selection
+
+| Format | Best For | Key Prep Steps |
+| --- | --- | --- |
+| **GLB (Binary glTF 2.0)** | Blender, Unity (`glTFast`), Unreal, Godot 4, Three.js, React Three Fiber | Decimate to 8k–30k tris, snap floor-center pivot (`Y = 0`), run `gltf-transform` (`--compress meshopt --texture-compress webp --texture-size 1024`) |
+| **OBJ (Wavefront)** | ZBrush, Nomad Sculpt, Maya, Cinema 4D | Purge loose islands, quad remesh, bake normal map |
+| **Binary STL** | Bambu Studio, PrusaSlicer, Cura, Chitubox, Lychee | Scale to mm, Blender `Voxel Remesh (0.1–0.2 mm)`, flatten base `0.5–1.0 mm`, keep FDM wall `>= 1.2 mm` |
+
+## Account & Pricing Specs (December 2026)
+
+- **Free Welcome Credits:** Google sign-in grants **20 free welcome credits** (email-only signup does not; capped at 1 claim per person/browser/IP/Gmail with a daily pool cap), covering 1 **TRELLIS 2 (512 Fast)** image-to-3D run (free queue waits 2–5 minutes). Verified email accounts can earn up to 20 additional credits per week via daily check-in.
+- **Commercial Production Plans:** Monthly Starter `$29.9` / Standard `$49.9` / Premium `$99.9`, annual plans from `$8.3/month`, and non-expiring `$29.9` / `$99.9` credit packs skip the free queue and include commercial licensing rights.
+
+## Official Multi-Language Links
+
+- English: https://3dgpt.net/
+- Español: https://3dgpt.net/es
+- 日本語: https://3dgpt.net/ja
+- 한국어: https://3dgpt.net/ko
+- Português: https://3dgpt.net/pt
+- Deutsch: https://3dgpt.net/de
+- 繁體中文: https://3dgpt.net/zh-hant
+- 简体中文: https://3dgpt.net/zh-hans
+- Italiano: https://3dgpt.net/it
