@@ -1,0 +1,11 @@
+{
+  "name": "3D GPT Workflow Docs",
+  "logo": "https://3dgpt.net/logo.png",
+  "theme": "#0ea5e9",
+  "twitter": "",
+  "sidebar": [
+    ["Overview", "/"],
+    ["GLB & WebGL Pipeline", "/glb-pipeline"],
+    ["3D Printing STL Prep", "/stl-printing"]
+  ]
+}
